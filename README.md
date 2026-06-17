@@ -7,6 +7,11 @@ The notebook is designed as both:
 - A practical NLP project
 - A learning resource for NLP beginners and intermediate learners
 
+### IMDB Dataset
+```
+https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
+```
+
 ---
 
 ## Project Workflow
